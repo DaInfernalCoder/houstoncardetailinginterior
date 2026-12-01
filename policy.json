@@ -1,14 +1,22 @@
 {
   "config": {
     "cleanUrls": true,
-    "trailingSlash": false,
+    "trailingSlash": true,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +25,10 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       }
@@ -53,31 +65,69 @@
     }
   ],
   "files": [
+    "/9d3a6f20e1b84c57a2f8d0c4b7e91a63.txt",
     "/about/index.html",
     "/assets/detail-buffing.jpg",
+    "/assets/detail-buffing.webp",
     "/assets/detail-glass.jpg",
+    "/assets/detail-glass.webp",
     "/assets/detail-polish.jpg",
+    "/assets/detail-polish.webp",
     "/assets/detail-pressure.jpg",
+    "/assets/detail-pressure.webp",
     "/assets/detail-wet-paint.jpg",
+    "/assets/detail-wet-paint.webp",
     "/assets/favicon.svg",
     "/assets/hero-route.jpg",
+    "/assets/hero-route.webp",
     "/assets/logo.svg",
+    "/assets/photos/interior-door-panel.webp",
+    "/assets/photos/interior-matte-badge.webp",
+    "/assets/photos/interior-polisher.webp",
+    "/assets/photos/interior-white-car-foam.webp",
+    "/assets/photos/interior-windshield-rain.webp",
     "/assets/service-foam.jpg",
+    "/assets/service-foam.webp",
     "/assets/service-interior.jpg",
+    "/assets/service-interior.webp",
     "/assets/service-wheel.jpg",
+    "/assets/service-wheel.webp",
+    "/blog/index.html",
+    "/blog/pet-hair-and-dog-odor-in-car-interiors/index.html",
+    "/blog/removing-a-musty-smell-from-your-car-in-houston/index.html",
+    "/blog/what-steam-cleaning-car-seats-can-fix/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/briar-forest-houston-tx/exterior-car-detailing-briar-forest/index.html",
+    "/locations/briar-forest-houston-tx/headlight-restoration-briar-forest/index.html",
+    "/locations/briar-forest-houston-tx/index.html",
+    "/locations/briar-forest-houston-tx/interior-car-detailing-briar-forest/index.html",
+    "/locations/briar-forest-houston-tx/mobile-car-wash-briar-forest/index.html",
+    "/locations/eldridge-parkway-houston-tx/exterior-car-detailing-eldridge-parkway/index.html",
+    "/locations/eldridge-parkway-houston-tx/headlight-restoration-eldridge-parkway/index.html",
+    "/locations/eldridge-parkway-houston-tx/index.html",
+    "/locations/eldridge-parkway-houston-tx/interior-car-detailing-eldridge-parkway/index.html",
+    "/locations/eldridge-parkway-houston-tx/mobile-car-wash-eldridge-parkway/index.html",
+    "/locations/energy-corridor-houston-tx/exterior-car-detailing-energy-corridor/index.html",
+    "/locations/energy-corridor-houston-tx/headlight-restoration-energy-corridor/index.html",
+    "/locations/energy-corridor-houston-tx/index.html",
+    "/locations/energy-corridor-houston-tx/interior-car-detailing-energy-corridor/index.html",
+    "/locations/energy-corridor-houston-tx/mobile-car-wash-energy-corridor/index.html",
+    "/locations/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
     "/styles.css"
   ]

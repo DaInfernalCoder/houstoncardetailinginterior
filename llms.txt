@@ -1,27 +1,47 @@
 # Houston Mobile Car Detailing Interior
 
-> Appointment-based mobile car detailing in Houston, Texas.
+> Appointment-based mobile interior car detailing for the Energy Corridor, Briar Forest and Eldridge Parkway areas of west Houston, Texas.
 
-## Primary pages
-- [Homepage](https://houstoncardetailinginterior.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://houstoncardetailinginterior.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://houstoncardetailinginterior.shop/#local-detailing): How mobile detailing works in Houston.
-
-## Verified business facts
-- Business name: Houston Mobile Car Detailing Interior
-- Primary service area: Houston, Texas
-- Telephone: +1 346-645-6236
-- Service: Appointment-based mobile car detailing
+## Key facts
+- Business: Houston Mobile Car Detailing Interior
+- Address: 1150 Eldridge Pkwy S, Houston, TX 77077
+- Phone: +1 346-645-6236
 - Booking: https://houstoncardetailinginterior.shop/scheduling
-- Google review profile: https://g.page/r/CVR5xFiy59eEEBM/review
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
+- Neighborhoods: Energy Corridor, Briar Forest, Eldridge Parkway
+- Pricing on the home page: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://houstoncardetailinginterior.shop/services/)
-- [Interior Car Detailing](https://houstoncardetailinginterior.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://houstoncardetailinginterior.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://houstoncardetailinginterior.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://houstoncardetailinginterior.shop/services/headlight-restoration/)
-- [About](https://houstoncardetailinginterior.shop/about/)
-- [Contact](https://houstoncardetailinginterior.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://houstoncardetailinginterior.shop/)
+- [Interior Car Detailing in Houston, TX](https://houstoncardetailinginterior.shop/services/interior-car-detailing/)
+- [Exterior Car Detailing in Houston, TX](https://houstoncardetailinginterior.shop/services/exterior-car-detailing/)
+- [Mobile Car Wash in Houston, TX](https://houstoncardetailinginterior.shop/services/mobile-car-wash/)
+- [Headlight Polishing in Houston, TX](https://houstoncardetailinginterior.shop/services/headlight-restoration/)
+- [Mobile Interior Detailing Services in Houston, TX](https://houstoncardetailinginterior.shop/services/)
+- [Mobile Car Detailing in the Energy Corridor, Houston TX](https://houstoncardetailinginterior.shop/locations/energy-corridor-houston-tx/)
+- [Mobile Car Detailing in Briar Forest, Houston TX](https://houstoncardetailinginterior.shop/locations/briar-forest-houston-tx/)
+- [Eldridge Parkway Mobile Interior Detailing in Houston](https://houstoncardetailinginterior.shop/locations/eldridge-parkway-houston-tx/)
+- [Houston Interior Detailing Areas](https://houstoncardetailinginterior.shop/locations/)
+- [Removing a Musty Smell From Your Car in Houston](https://houstoncardetailinginterior.shop/blog/removing-a-musty-smell-from-your-car-in-houston/)
+- [Pet Hair and Dog Odor in Car Interiors: What Works](https://houstoncardetailinginterior.shop/blog/pet-hair-and-dog-odor-in-car-interiors/)
+- [What Steam Cleaning Car Seats Can and Cannot Fix](https://houstoncardetailinginterior.shop/blog/what-steam-cleaning-car-seats-can-fix/)
+- [Car Interior Care Blog for Houston Drivers](https://houstoncardetailinginterior.shop/blog/)
+- [About Houston Mobile Car Detailing Interior](https://houstoncardetailinginterior.shop/about/)
+- [Contact Houston Mobile Car Detailing Interior](https://houstoncardetailinginterior.shop/contact/)
+- [Customer Reviews](https://houstoncardetailinginterior.shop/reviews/)
+- [Photo Gallery](https://houstoncardetailinginterior.shop/gallery/)
+- [FAQ](https://houstoncardetailinginterior.shop/faq/)
+
+## Service pages in each neighborhood
+- [Interior Detailing in Energy Corridor, TX](https://houstoncardetailinginterior.shop/locations/energy-corridor-houston-tx/interior-car-detailing-energy-corridor/)
+- [Exterior Detailing in Energy Corridor, TX](https://houstoncardetailinginterior.shop/locations/energy-corridor-houston-tx/exterior-car-detailing-energy-corridor/)
+- [Mobile Car Wash in Energy Corridor, TX](https://houstoncardetailinginterior.shop/locations/energy-corridor-houston-tx/mobile-car-wash-energy-corridor/)
+- [Headlight Polishing in Energy Corridor, TX](https://houstoncardetailinginterior.shop/locations/energy-corridor-houston-tx/headlight-restoration-energy-corridor/)
+- [Interior Detailing in Briar Forest, TX](https://houstoncardetailinginterior.shop/locations/briar-forest-houston-tx/interior-car-detailing-briar-forest/)
+- [Exterior Detailing in Briar Forest, TX](https://houstoncardetailinginterior.shop/locations/briar-forest-houston-tx/exterior-car-detailing-briar-forest/)
+- [Mobile Car Wash in Briar Forest, TX](https://houstoncardetailinginterior.shop/locations/briar-forest-houston-tx/mobile-car-wash-briar-forest/)
+- [Headlight Polishing in Briar Forest, TX](https://houstoncardetailinginterior.shop/locations/briar-forest-houston-tx/headlight-restoration-briar-forest/)
+- [Interior Detailing in Eldridge Parkway, TX](https://houstoncardetailinginterior.shop/locations/eldridge-parkway-houston-tx/interior-car-detailing-eldridge-parkway/)
+- [Exterior Detailing in Eldridge Parkway, TX](https://houstoncardetailinginterior.shop/locations/eldridge-parkway-houston-tx/exterior-car-detailing-eldridge-parkway/)
+- [Mobile Car Wash in Eldridge Parkway, TX](https://houstoncardetailinginterior.shop/locations/eldridge-parkway-houston-tx/mobile-car-wash-eldridge-parkway/)
+- [Headlight Polishing in Eldridge Parkway, TX](https://houstoncardetailinginterior.shop/locations/eldridge-parkway-houston-tx/headlight-restoration-eldridge-parkway/)
